@@ -1,14 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="$CONTROLLER_NAME$"
-            prefHeight="400.0" prefWidth="600.0" >
 
+<AnchorPane prefHeight="640.0" prefWidth="852.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject.Nasiba_2311990.DelivaryValidationController">
+   <children>
+      <TableView fx:id="TableView" layoutX="16.0" layoutY="45.0" prefHeight="376.0" prefWidth="816.0">
+        <columns>
+          <TableColumn fx:id="PoIdTV" prefWidth="103.20001411437988" text="PO ID" />
+          <TableColumn fx:id="supplierTV" prefWidth="95.99996185302734" text="supplier " />
+            <TableColumn fx:id="FuelTypeTV" prefWidth="90.39996337890625" text="fuel type " />
+            <TableColumn fx:id="OrderedQtyTV" prefWidth="96.800048828125" text="ordered qty " />
+            <TableColumn fx:id="recievedQtyTV" prefWidth="112.00003051757812" text="recieved qty " />
+            <TableColumn fx:id="UnitPieceTV" prefWidth="104.79998779296875" text="unit price " />
+            <TableColumn fx:id="OrderDataTV" prefWidth="105.5999755859375" text="order date " />
+            <TableColumn fx:id="StatusTV" prefWidth="117.60009765625" text="status " />
+        </columns>
+      </TableView>
+      <Line endX="751.0" layoutX="101.0" layoutY="448.0" startX="-100.0" />
+      <Text layoutX="59.0" layoutY="497.0" strokeType="OUTSIDE" strokeWidth="0.0" text="recieved qty : " wrappingWidth="82.13671875" />
+      <TextField fx:id="recievedQtyTF" layoutX="148.0" layoutY="480.0" />
+      <Button layoutX="357.0" layoutY="480.0" mnemonicParsing="false" onAction="#DelivaryValidationButtonOnAction" prefHeight="26.0" prefWidth="470.0" text="Delivary Validation " />
+      <Label fx:id="StatusLable" layoutX="195.0" layoutY="541.0" prefHeight="70.0" prefWidth="366.0" text="Status " />
+   </children>
 </AnchorPane>

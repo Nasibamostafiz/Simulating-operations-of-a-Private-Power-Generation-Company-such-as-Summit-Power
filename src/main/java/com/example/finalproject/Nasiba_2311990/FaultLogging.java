@@ -2,7 +2,7 @@ package com.example.finalproject.Nasiba_2311990;
 
 import java.time.LocalDate;
 
-public class FaultLoging {
+public class FaultLogging {
 
     private String faultId ;
     private String unitId ;
@@ -81,7 +81,7 @@ public class FaultLoging {
                 '}';
     }
 
-    public FaultLoging(String faultId, String unitId, String description, String severity, LocalDate reportedDate, double downtimeHours, boolean cleared) {
+    public FaultLogging(String faultId, String unitId, String description, String severity, LocalDate reportedDate, double downtimeHours, boolean cleared) {
         this.faultId = faultId;
         this.unitId = unitId;
         this.description = description;
