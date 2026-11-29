@@ -35,7 +35,7 @@ public class LowStockAlertManagementController
     @javafx.fxml.FXML
     public void initialize() {
 
-        // " disel " , " natural Oil " , " Gas "
+
 
 
         FuelTypeCB.getItems().addAll(" disel " , " natural Oil " , " Gas ");
