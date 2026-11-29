@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="657.0" prefWidth="885.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject.Nasiba_2311990.SparePartsRequisitionController">
+   <children>
+      <Text layoutX="50.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Requisition ID : " wrappingWidth="120.53670501708984" />
+      <Text layoutX="50.0" layoutY="98.0" strokeType="OUTSIDE" strokeWidth="0.0" text="UnitID : " wrappingWidth="120.53670501708984" />
+      <Text layoutX="50.0" layoutY="148.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Part Name : " wrappingWidth="120.53670501708984" />
+      <Text layoutX="413.0" layoutY="61.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Quantity : " wrappingWidth="120.53670501708984" />
+      <Text layoutX="413.0" layoutY="105.0" strokeType="OUTSIDE" strokeWidth="0.0" text="urgency : " wrappingWidth="120.53670501708984" />
+      <Text layoutX="413.0" layoutY="147.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Request Date : " wrappingWidth="120.53670501708984" />
+      <TextField fx:id="reqIdTF" layoutX="164.0" layoutY="36.0" />
+      <TextField fx:id="UnitIDTF" layoutX="164.0" layoutY="79.0" />
+      <TextField fx:id="PartnameTF" layoutX="164.0" layoutY="130.0" />
+      <TextField fx:id="QuantityTF" layoutX="521.0" layoutY="44.0" />
+      <ComboBox fx:id="UrgencyCB" layoutX="521.0" layoutY="90.0" prefWidth="150.0" />
+      <DatePicker fx:id="ReqDateDP" layoutX="521.0" layoutY="130.0" />
+      <Button layoutX="239.0" layoutY="208.0" mnemonicParsing="false" onAction="#AddToTheTableButtonONAction" prefHeight="26.0" prefWidth="406.0" text="Add to the Table " />
+      <Line endX="784.8928833007812" layoutX="101.0" layoutY="272.0" startX="-100.0" />
+      <TableView fx:id="TableView" layoutX="39.0" layoutY="302.0" prefHeight="323.0" prefWidth="810.0">
+        <columns>
+          <TableColumn fx:id="ReqIdTV" prefWidth="141.59997177124023" text="Requisition ID" />
+          <TableColumn fx:id="UnitIdTv" prefWidth="122.39997863769531" text="UnitID" />
+            <TableColumn fx:id="PartnameTV" prefWidth="112.800048828125" text="Part name " />
+            <TableColumn fx:id="QuantityTV" prefWidth="137.5999755859375" text="quantity " />
+            <TableColumn fx:id="UrgencyTV" prefWidth="148.00006103515625" text="urgency " />
+            <TableColumn fx:id="ReqDateTV" prefWidth="155.199951171875" text="Request date " />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="663.0" prefWidth="878.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.finalproject.Nasiba_2311990.FuelQualityLoggingController">
+   <children>
+      <Text layoutX="73.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Batch Id : " wrappingWidth="90.13671493530273" />
+      <Text layoutX="73.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Po Id : " wrappingWidth="90.13671493530273" />
+      <Text layoutX="439.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="calorific Value : " wrappingWidth="90.13671493530273" />
+      <Text layoutX="439.0" layoutY="94.0" strokeType="OUTSIDE" strokeWidth="0.0" text="sulfur Content : " wrappingWidth="90.13671493530273" />
+      <Text layoutX="73.0" layoutY="141.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Fuel Type : " wrappingWidth="90.13671493530273" />
+      <Text layoutX="439.0" layoutY="141.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Lab Result : " wrappingWidth="90.13671493530273" />
+      <TextField fx:id="BatchIdTF" layoutX="171.0" layoutY="38.0" />
+      <TextField fx:id="PoIdTF" layoutX="171.0" layoutY="76.0" />
+      <TextField fx:id="CalVaueTF" layoutX="566.0" layoutY="37.0" />
+      <TextField fx:id="SulContentTF" layoutX="566.0" layoutY="76.0" />
+      <ComboBox fx:id="FuelTypeCB" layoutX="171.0" layoutY="124.0" prefWidth="150.0" />
+      <ComboBox fx:id="LabResultCB" layoutX="565.0" layoutY="124.0" prefWidth="150.0" />
+      <Button layoutX="235.0" layoutY="200.0" mnemonicParsing="false" onAction="#AddToTheTableButtonOnAction" prefHeight="26.0" prefWidth="427.0" text="Add To The Table " />
+      <Line endX="777.0000610351562" layoutX="101.0" layoutY="270.0" startX="-100.0" />
+      <TableView fx:id="TableView" layoutX="46.0" layoutY="301.0" prefHeight="328.0" prefWidth="794.0">
+        <columns>
+          <TableColumn fx:id="BatchIdTV" prefWidth="136.79998397827148" text="Batch Id" />
+          <TableColumn fx:id="PoIdTV" prefWidth="137.59999084472656" text="Po Id " />
+            <TableColumn fx:id="FuelTypeTV" prefWidth="116.79998779296875" text="Fuel Type " />
+            <TableColumn fx:id="CalValueTV" prefWidth="124.0" text="calorific value " />
+            <TableColumn fx:id="SalcontentTV" prefWidth="140.00006103515625" text="salfur Content " />
+            <TableColumn fx:id="LabResultTV" prefWidth="146.39996337890625" text="lab result " />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
