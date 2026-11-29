@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="432.0" prefWidth="610.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.MonitoremployeeperformanceViewController">
+   <children>
+      <Label layoutX="40.0" layoutY="42.0" text="Employee ID" />
+      <Label layoutX="40.0" layoutY="84.0" text="Employee Name" />
+      <Label layoutX="40.0" layoutY="125.0" text="Performance Score" />
+      <Label layoutX="312.0" layoutY="42.0" text="Department" />
+      <Label layoutX="312.0" layoutY="84.0" text="Performance Rating" />
+      <TextField fx:id="employeeIdTextField" layoutX="150.0" layoutY="37.0" prefHeight="26.0" prefWidth="119.0" />
+      <TextField fx:id="employeeNameTextField" layoutX="150.0" layoutY="79.0" prefHeight="26.0" prefWidth="119.0" />
+      <TextField fx:id="performanceScoreTextField" layoutX="150.0" layoutY="120.0" prefHeight="26.0" prefWidth="119.0" />
+      <ComboBox fx:id="departmentComboBox" layoutX="427.0" layoutY="38.0" prefHeight="26.0" prefWidth="106.0" />
+      <ComboBox fx:id="performanceRatingComboBox" layoutX="428.0" layoutY="80.0" prefHeight="26.0" prefWidth="105.0" />
+      <Button layoutX="54.0" layoutY="168.0" mnemonicParsing="false" onAction="#AddPerformanceButtonOA" text="Add Performance" />
+      <Button layoutX="201.0" layoutY="168.0" mnemonicParsing="false" onAction="#UpdatePerformanceButtonOA" text="Update Performance" />
+      <Button layoutX="384.0" layoutY="168.0" mnemonicParsing="false" onAction="#DeleteButtonOA" text="Delete" />
+      <Button layoutX="514.0" layoutY="168.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="performanceTableView" layoutX="47.0" layoutY="206.0" prefHeight="154.0" prefWidth="533.0">
+        <columns>
+          <TableColumn fx:id="idColumn" prefWidth="91.20001220703125" text="Employee ID" />
+          <TableColumn fx:id="nameColumn" prefWidth="105.60002136230469" text="Employee Name" />
+            <TableColumn fx:id="departmentColumn" text="Department" />
+            <TableColumn fx:id="scoreColumn" prefWidth="119.99993896484375" text="Performance Score" />
+            <TableColumn fx:id="ratingColumn" prefWidth="133.60003662109375" text="Performance Rating" />
+        </columns>
+      </TableView>
+      <Label fx:id="statusLabel" layoutX="204.0" layoutY="385.0" prefHeight="18.0" prefWidth="119.0" style="-fx-background-color: red;" text="Status" />
+   </children>
+</AnchorPane>

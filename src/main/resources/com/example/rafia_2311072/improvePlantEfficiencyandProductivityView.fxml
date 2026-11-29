@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.improvePlantEfficiencyandProductivityViewController">
+   <children>
+      <Label layoutX="32.0" layoutY="33.0" text="Initiative ID" />
+      <Label layoutX="32.0" layoutY="72.0" text="Process Name" />
+      <Label layoutX="32.0" layoutY="120.0" text="Current Output Rate" />
+      <Label layoutX="313.0" layoutY="33.0" text="Target Output Rate" />
+      <Label layoutX="313.0" layoutY="72.0" text="Status" />
+      <Label fx:id="StatusLabel" layoutX="149.0" layoutY="368.0" prefHeight="18.0" prefWidth="122.0" style="-fx-background-color: red;" text="Status" />
+      <TextField fx:id="initiativeIdTextField" layoutX="155.0" layoutY="28.0" prefHeight="26.0" prefWidth="110.0" />
+      <TextField fx:id="processNameTextField" layoutX="155.0" layoutY="67.0" prefHeight="26.0" prefWidth="110.0" />
+      <TextField fx:id="currentOutputTextField" layoutX="155.0" layoutY="115.0" prefHeight="26.0" prefWidth="110.0" />
+      <TextField fx:id="targetOutputTextField" layoutX="428.0" layoutY="29.0" prefHeight="26.0" prefWidth="121.0" />
+      <ComboBox fx:id="statusComboBox" layoutX="429.0" layoutY="68.0" prefHeight="26.0" prefWidth="122.0" />
+      <Button layoutX="62.0" layoutY="161.0" mnemonicParsing="false" onAction="#AddButtonOA" text="Add" />
+      <Button layoutX="403.0" layoutY="161.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <Button layoutX="224.0" layoutY="161.0" mnemonicParsing="false" onAction="#UpdateStatusButtonOA" text="Update Status" />
+      <TableView fx:id="efficiencyTableView" layoutX="45.0" layoutY="200.0" prefHeight="150.0" prefWidth="490.0">
+        <columns>
+          <TableColumn fx:id="idColumn" prefWidth="104.0" text="Initiative ID" />
+          <TableColumn fx:id="processNameColumn" prefWidth="117.60003662109375" text="Process Name" />
+            <TableColumn fx:id="currentRateColumn" prefWidth="100.00006103515625" text="Current Rate" />
+            <TableColumn fx:id="targetRateColumn" prefWidth="95.20001220703125" text="Target Rate" />
+            <TableColumn fx:id="statusColumn" prefWidth="71.20001220703125" text="Status" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

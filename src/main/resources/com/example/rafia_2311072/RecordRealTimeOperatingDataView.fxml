@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.RecordRealTimeOperatingDataViewController">
+   <children>
+      <Label layoutX="47.0" layoutY="28.0" text="Log ID" />
+      <Label layoutX="47.0" layoutY="64.0" text="Unit Name" />
+      <Label layoutX="47.0" layoutY="102.0" text="Parameter Name" />
+      <Label layoutX="329.0" layoutY="28.0" text="Recorded Value" />
+      <Label layoutX="329.0" layoutY="64.0" text="Unit of Measure" />
+      <Label layoutX="329.0" layoutY="102.0" text="Alert Status" />
+      <TextField fx:id="logIdTextField" layoutX="144.0" layoutY="24.0" />
+      <TextField fx:id="unitNameTextField" layoutX="145.0" layoutY="60.0" />
+      <TextField fx:id="parameterNameTextField" layoutX="144.0" layoutY="98.0" />
+      <TextField fx:id="recordedValueTextField" layoutX="430.0" layoutY="24.0" prefHeight="26.0" prefWidth="136.0" />
+      <ComboBox fx:id="unitOfMeasureComboBox" layoutX="430.0" layoutY="60.0" prefHeight="26.0" prefWidth="136.0" />
+      <ComboBox fx:id="alertStatusComboBox" layoutX="430.0" layoutY="98.0" prefHeight="26.0" prefWidth="136.0" />
+      <Button layoutX="35.0" layoutY="146.0" mnemonicParsing="false" onAction="#AddButtonOA" text="Add" />
+      <Button layoutX="159.0" layoutY="146.0" mnemonicParsing="false" onAction="#UpdateButtonOA" text="Update" />
+      <Button layoutX="274.0" layoutY="146.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="operatingDataTableView" layoutX="35.0" layoutY="192.0" prefHeight="154.0" prefWidth="536.0">
+        <columns>
+          <TableColumn fx:id="logIdCol" prefWidth="75.0" text="Log ID" />
+          <TableColumn fx:id="unitNameCol" prefWidth="75.0" text="Unit Name" />
+            <TableColumn fx:id="parameterNameCol" prefWidth="104.79998779296875" text="Parameter Name" />
+            <TableColumn fx:id="recordedValueCol" prefWidth="98.39996337890625" text="Recorded Value" />
+            <TableColumn fx:id="unitOfMeasureCol" prefWidth="98.4000244140625" text="Unit of Measure" />
+            <TableColumn fx:id="alertStatusCol" prefWidth="79.20001220703125" text="Alert Status" />
+        </columns>
+      </TableView>
+      <Label fx:id="statusLabel" layoutX="220.0" layoutY="360.0" prefHeight="18.0" prefWidth="136.0" style="-fx-background-color: red;" text="Status" />
+   </children>
+</AnchorPane>

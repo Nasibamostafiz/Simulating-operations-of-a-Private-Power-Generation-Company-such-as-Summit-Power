@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="422.0" prefWidth="607.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.controlplantbudgetandexpensesViewController">
+   <children>
+      <Label layoutX="38.0" layoutY="78.0" prefHeight="19.0" prefWidth="110.0" text="Allocated Amount">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="38.0" layoutY="33.0" prefHeight="19.0" prefWidth="65.0" text="Budget Id">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="38.0" layoutY="122.0" prefHeight="18.0" prefWidth="84.0" text="Expenses">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="budgetIdTextField" layoutX="174.0" layoutY="30.0" />
+      <TextField fx:id="allocatedAmountTextField" layoutX="175.0" layoutY="75.0" />
+      <TextField fx:id="expensesTextField" layoutX="175.0" layoutY="118.0" />
+      <Button layoutX="422.0" layoutY="30.0" mnemonicParsing="false" onAction="#AddBudgetButtonOA" prefHeight="26.0" prefWidth="110.0" text="Add Budget">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="422.0" layoutY="74.0" mnemonicParsing="false" onAction="#UpdateBudgetButtonOA" prefHeight="26.0" prefWidth="110.0" text="Update Budget">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button layoutX="422.0" layoutY="118.0" mnemonicParsing="false" onAction="#ClearFieldsButtonOA" prefHeight="26.0" prefWidth="110.0" text="Clear Fields">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <TableView fx:id="budgetTableView" layoutX="57.0" layoutY="158.0" prefHeight="182.0" prefWidth="426.0">
+        <columns>
+          <TableColumn fx:id="budgetIdColumn" prefWidth="138.39996337890625" text="Budget ID" />
+          <TableColumn fx:id="allocatedAmountColumn" prefWidth="150.4000701904297" text="Allocated Amount" />
+            <TableColumn fx:id="expensesColumn" prefWidth="135.20001220703125" text="Expenses" />
+        </columns>
+      </TableView>
+      <Label fx:id="remainingBalanceLabel" layoutX="45.0" layoutY="371.0" prefHeight="18.0" prefWidth="206.0" style="-fx-background-color: aqua;" text="Remaining Balance" />
+      <Label fx:id="statusMessageLabel" layoutX="323.0" layoutY="371.0" prefHeight="18.0" prefWidth="206.0" style="-fx-background-color: yellow;" text="Status Message" />
+   </children>
+</AnchorPane>

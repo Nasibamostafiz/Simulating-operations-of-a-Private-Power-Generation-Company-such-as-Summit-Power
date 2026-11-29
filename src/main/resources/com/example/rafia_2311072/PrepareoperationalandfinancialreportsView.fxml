@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="445.0" prefWidth="630.0" style="-fx-background-image: red;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.PrepareoperationalandfinancialreportsViewController">
+   <children>
+      <Label layoutX="31.0" layoutY="24.0" text="Report ID" />
+      <Label layoutX="31.0" layoutY="63.0" text="Total Revenue" />
+      <Label layoutX="31.0" layoutY="106.0" text="Operational Expenses" />
+      <Label layoutX="300.0" layoutY="24.0" text="Report Title" />
+      <Label layoutX="300.0" layoutY="63.0" text="Report Type" />
+      <Label layoutX="300.0" layoutY="106.0" text="Approval Status" />
+      <TextField fx:id="reportIDTextField" layoutX="149.0" layoutY="20.0" prefHeight="26.0" prefWidth="114.0" />
+      <TextField fx:id="totalRevenueTextField" layoutX="150.0" layoutY="59.0" prefHeight="26.0" prefWidth="114.0" />
+      <TextField fx:id="operationalExpensesTextField" layoutX="151.0" layoutY="102.0" prefHeight="26.0" prefWidth="114.0" />
+      <TextField fx:id="reportTitleTextField" layoutX="404.0" layoutY="20.0" prefHeight="26.0" prefWidth="131.0" />
+      <ComboBox fx:id="reportTypeComboBox" layoutX="403.0" layoutY="59.0" prefHeight="26.0" prefWidth="131.0" />
+      <ComboBox fx:id="approvalStatusComboBox" layoutX="404.0" layoutY="102.0" prefHeight="26.0" prefWidth="131.0" />
+      <Button layoutX="19.0" layoutY="148.0" mnemonicParsing="false" onAction="#AddReportButtonOA" text="Add Report" />
+      <Button layoutX="188.0" layoutY="148.0" mnemonicParsing="false" onAction="#UpdateStatusButtonOA" text="Update Status" />
+      <Button layoutX="345.0" layoutY="148.0" mnemonicParsing="false" onAction="#DeleteButtonOA" text="Delete" />
+      <Button layoutX="484.0" layoutY="148.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="reportTableView" layoutX="14.0" layoutY="200.0" prefHeight="167.0" prefWidth="599.0">
+        <columns>
+          <TableColumn fx:id="reportIDCol" prefWidth="75.0" text="Report ID" />
+          <TableColumn fx:id="reportTitleCol" prefWidth="75.0" text="Report Title" />
+            <TableColumn fx:id="reportTypeCol" prefWidth="75.0" text="Report Type" />
+            <TableColumn fx:id="totalRevenueCol" prefWidth="97.59999084472656" text="Total Revenue" />
+            <TableColumn fx:id="operationalExpensesCol" prefWidth="133.60003662109375" text="Operational Expenses" />
+            <TableColumn fx:id="approvalStatusCol" prefWidth="140.79997558593755" text="Approval Status" />
+        </columns>
+      </TableView>
+      <Label fx:id="statusLabel" layoutX="240.0" layoutY="397.0" prefHeight="18.0" prefWidth="131.0" style="-fx-background-color: red;" text="Status" />
+   </children>
+</AnchorPane>

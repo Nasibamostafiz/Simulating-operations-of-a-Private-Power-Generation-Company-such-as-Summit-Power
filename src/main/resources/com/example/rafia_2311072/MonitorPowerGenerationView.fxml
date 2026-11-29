@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.MonitorPowerGenerationViewController">
+   <children>
+      <Label layoutX="45.0" layoutY="32.0" text="Generator ID" />
+      <Label layoutX="45.0" layoutY="76.0" text="Generator Name" />
+      <Label layoutX="321.0" layoutY="32.0" text="Energy Source" />
+      <Label layoutX="321.0" layoutY="76.0" text="Operational Status" />
+      <TextField fx:id="generatorIdTextField" layoutX="147.0" layoutY="28.0" prefHeight="26.0" prefWidth="130.0" />
+      <TextField fx:id="generatorNameTextField" layoutX="148.0" layoutY="72.0" prefHeight="26.0" prefWidth="130.0" />
+      <ComboBox fx:id="energySourceComboBox" layoutX="432.0" layoutY="28.0" prefHeight="26.0" prefWidth="115.0" />
+      <ComboBox fx:id="operationalStatusComboBox" layoutX="432.0" layoutY="72.0" prefHeight="26.0" prefWidth="115.0" />
+      <Label fx:id="statusLabel" layoutX="184.0" layoutY="350.0" prefHeight="18.0" prefWidth="115.0" style="-fx-background-color: red;" text="Status" />
+      <Button layoutX="59.0" layoutY="122.0" mnemonicParsing="false" onAction="#AddGeneratorButtonOA" text="Add Generator" />
+      <Button layoutX="235.0" layoutY="122.0" mnemonicParsing="false" onAction="#UpdateStatusButtonOA" text="Update Status" />
+      <Button layoutX="433.0" layoutY="122.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="powerGenerationTableView" layoutX="73.0" layoutY="182.0" prefHeight="154.0" prefWidth="402.0">
+        <columns>
+          <TableColumn fx:id="idColumn" prefWidth="86.39996337890625" text="Generator ID" />
+          <TableColumn fx:id="nameColumn" prefWidth="104.79998779296875" text="Generator Name" />
+            <TableColumn fx:id="sourceColumn" prefWidth="88.800048828125" text="Energy Source" />
+            <TableColumn fx:id="statusColumn" prefWidth="119.199951171875" text="Operational Status" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

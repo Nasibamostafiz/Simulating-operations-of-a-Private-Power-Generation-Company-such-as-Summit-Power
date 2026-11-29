@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="435.0" prefWidth="610.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.CoordinateMaintenanceActivitiesViewController">
+   <children>
+      <Label layoutX="45.0" layoutY="50.0" text="Maintenance ID" />
+      <Label layoutX="45.0" layoutY="94.0" text="Maintenance Date" />
+      <Label layoutX="345.0" layoutY="50.0" text="Maintenance Type" />
+      <Label layoutX="345.0" layoutY="94.0" text="Status" />
+      <Label layoutX="99.0" layoutY="369.0" />
+      <Label fx:id="FilterLabel" layoutX="359.0" layoutY="369.0" prefHeight="18.0" prefWidth="84.0" text="Filter" />
+      <TextField fx:id="maintenanceIdTF" layoutX="156.0" layoutY="46.0" prefHeight="26.0" prefWidth="98.0" />
+      <ComboBox fx:id="maintenanceTypeCB" layoutX="458.0" layoutY="46.0" prefHeight="26.0" prefWidth="110.0" />
+      <ComboBox fx:id="statusCB" layoutX="461.0" layoutY="90.0" prefHeight="26.0" prefWidth="110.0" />
+      <Button layoutX="47.0" layoutY="138.0" mnemonicParsing="false" onAction="#AddMaintenanceButtonOA" text="Add Maintenance" />
+      <Button layoutX="222.0" layoutY="138.0" mnemonicParsing="false" onAction="#UpdateStatusButtonOA" text="Update Status" />
+      <Button layoutX="376.0" layoutY="138.0" mnemonicParsing="false" onAction="#DeleteButtonOA" text="Delete" />
+      <Button layoutX="481.0" layoutY="138.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="maintenanceTableView" layoutX="93.0" layoutY="194.0" prefHeight="155.0" prefWidth="414.0">
+        <columns>
+          <TableColumn fx:id="idCol" prefWidth="107.20004272460938" text="Maintenance ID" />
+          <TableColumn fx:id="typeCol" prefWidth="118.40000915527344" text="Maintenance Type" />
+            <TableColumn minWidth="0.0" prefWidth="0.0" text="C2" />
+            <TableColumn fx:id="dateCol" prefWidth="119.20001220703125" text="Maintenance Date" />
+            <TableColumn fx:id="statusCol" prefWidth="66.39999999999998" text="Status" />
+        </columns>
+      </TableView>
+      <DatePicker fx:id="maintenanceDateDP" layoutX="156.0" layoutY="90.0" prefHeight="26.0" prefWidth="97.0" />
+      <Label fx:id="MassageLabel" layoutX="115.0" layoutY="369.0" prefHeight="18.0" prefWidth="97.0" text="Massage " />
+   </children>
+</AnchorPane>

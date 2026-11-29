@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.rafia_2311072.RespondtoSystemAlarmsViewController">
+   <children>
+      <Label layoutX="56.0" layoutY="43.0" text="Alarm ID " />
+      <Label layoutX="56.0" layoutY="83.0" text="Alarm Time " />
+      <Label layoutX="361.0" layoutY="43.0" text="Alarm Type " />
+      <Label layoutX="361.0" layoutY="83.0" text="Severity " />
+      <Label fx:id="statusLabel" layoutX="209.0" layoutY="354.0" prefHeight="18.0" prefWidth="127.0" style="-fx-background-color: red;" text="Status" />
+      <TextField fx:id="alarmIdTextField" layoutX="161.0" layoutY="39.0" />
+      <DatePicker fx:id="alarmDatePicker" layoutX="160.0" layoutY="78.0" prefHeight="26.0" prefWidth="150.0" />
+      <ComboBox fx:id="alarmTypeComboBox" layoutX="444.0" layoutY="39.0" prefHeight="26.0" prefWidth="142.0" />
+      <ComboBox fx:id="severityComboBox" layoutX="444.0" layoutY="78.0" prefHeight="26.0" prefWidth="142.0" />
+      <Button layoutX="45.0" layoutY="122.0" mnemonicParsing="false" onAction="#AddButtonOA" text="Add" />
+      <Button layoutX="209.0" layoutY="122.0" mnemonicParsing="false" onAction="#DeleteButtonOA" text="Delete" />
+      <Button layoutX="381.0" layoutY="122.0" mnemonicParsing="false" onAction="#ClearButtonOA" text="Clear" />
+      <TableView fx:id="alarmTableView" layoutX="122.0" layoutY="177.0" prefHeight="151.0" prefWidth="358.0">
+        <columns>
+          <TableColumn fx:id="alarmIdColumn" prefWidth="82.4000244140625" text="Alarm ID" />
+          <TableColumn fx:id="alarmTypeColumn" prefWidth="85.5999755859375" text="Alarm Type" />
+            <TableColumn fx:id="severityColumn" prefWidth="96.0" text="Severity" />
+            <TableColumn fx:id="alarmTimeColumn" prefWidth="94.4000244140625" text="Alarm Time" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
